@@ -1,4 +1,4 @@
-# Prowadzenie dokumentacji rozwoj nowej usługi medycznej przy użyciu GIT i GitGub
+# Prowadzenie dokumentacji rozwoju nowej usługi medycznej przy użyciu GIT i GitHub
 ---
 ## 1. Opis usługi medycznej oraz dokumentów stworzonych w projekcie
    - Opisana usługa polega na **odpłatnym** wynajmowaniu prywatnych karetek w celu szybszego przetransportowania pacjenta zza granicy czy pomiędzy placówkami medycznymi na terenie kraju.
