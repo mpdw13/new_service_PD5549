@@ -1,0 +1,3 @@
+Potencjalne ryzyka:
+-Wezwanie i śledzenie transportu wymaga połączenia z siecią.
+-Firma nie zapewnia miejsca w placówkach medycznych.
